@@ -38,7 +38,7 @@ The application will be accessible at `http://localhost:3000`.
 
 ## Architecture & Engineering Decisions
 
-*   **Gemini 1.5 Flash Selection:** The Google Gemini 1.5 Flash model was chosen explicitly for its fast inference speeds and robust native multimodal capabilities. This makes it highly efficient for direct OCR text extraction and spatial data comprehension directly from raw image binaries.
+*   **Gemini 2.5 Flash Selection:** The Google Gemini 2.5 Flash model was chosen explicitly for its fast inference speeds and robust native multimodal capabilities. This makes it highly efficient for direct OCR text extraction and spatial data comprehension directly from raw image binaries.
 *   **Strict JSON Enforcement:** To prevent the model from generating hallucinated conversational padding, the extraction route enforces a strict JSON output by defining a precise `responseSchema`. This guarantees the frontend receives highly predictable, strictly-typed data payloads that seamlessly bind to the component states without requiring complex RegEx parsing.
 *   **Next.js Hydration Safety:** To avoid React server-hydration mismatch errors common with client-side caching mechanisms, the application implements safe mount-checking hooks. This guarantees that the server-rendered DOM does not conflict with the client-side `localStorage` array, ensuring a stable transition during the initial paint sequence.
 
